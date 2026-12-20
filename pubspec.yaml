@@ -1,0 +1,35 @@
+name: navora
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  camera: ^0.12.2
+  firebase_core: ^5.2.0
+  firebase_ai: ^5.2.0
+  firebase_app_check: ^0.5.2
+  flutter_tts: ^4.2.5
+  google_mlkit_text_recognition: ^1.0.3
+  image_picker: ^1.2.4
+  speech_to_text: ^7.5.0
+  geolocator: ^14.2.0
+  geocoding: ^5.1.0
+  url_launcher: ^6.3.3
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/navora_logo.png
